@@ -1,0 +1,29 @@
+# React / Node
+client/node_modules/
+client/dist/
+
+# Environment files
+.env
+client/.env
+server/.env
+
+# Vite
+.vite/
+
+# Logs
+*.log
+
+
+# ASP.NET Core
+server/bin/
+server/obj/
+
+# Visual Studio
+.vs/
+
+# Rider / JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

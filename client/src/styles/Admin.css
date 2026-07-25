@@ -1,0 +1,77 @@
+.admin-layout {
+
+    display: grid;
+
+    grid-template-columns: 80% 20%;
+
+    gap: 2rem;
+
+    padding: 2rem;
+
+}
+
+
+.admin-editor {
+
+    width: 100%;
+
+}
+
+
+.admin-sidebar {
+
+    border-left: 1px solid #ddd;
+
+    padding-left: 1rem;
+
+}
+
+
+.admin-post {
+
+    margin-bottom: 1.5rem;
+
+    padding-bottom: 1rem;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+
+.admin-post h3 {
+
+    font-size: 1rem;
+
+}
+
+
+.admin-post button {
+
+    margin-right: .5rem;
+
+}
+
+.blog-editor {
+
+    width: 100%;
+
+    min-height: 500px;
+
+    resize: vertical;
+
+    font-size: 1.1rem;
+
+    padding: 1rem;
+
+}
+
+
+form input {
+
+    width: 100%;
+
+    padding: .75rem;
+
+    margin-bottom: 1rem;
+
+}

@@ -1,0 +1,24 @@
+.blog-editor {
+
+    width: 100%;
+
+    min-height: 500px;
+
+    resize: vertical;
+
+    padding: 1rem;
+
+    font-size: 1.1rem;
+
+}
+
+
+form input {
+
+    width: 100%;
+
+    padding: .75rem;
+
+    margin-bottom: 1rem;
+
+}
